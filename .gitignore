@@ -22,11 +22,22 @@ dist/
 build/
 .cache/
 .sass-cache/
+.next/
+out/
 
 # Environment files
 .env
 .env.local
 .env.*.local
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+.pytest_cache/
 
 # Prepros
 .prepros-cache/

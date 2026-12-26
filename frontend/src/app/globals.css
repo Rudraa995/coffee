@@ -1,0 +1,10 @@
+/* Home page only: shift the Coffee Blend brand slightly to the left */
+.home-navbar .navbar-brand {
+  margin-left: -10px;
+}
+
+@media (min-width: 992px) {
+  .home-navbar .navbar-brand {
+    margin-left: -22px;
+  }
+}

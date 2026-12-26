@@ -1,0 +1,77 @@
+PRODUCTS = [
+    {
+        "id": 1,
+        "name": "Coffee Capuccino",
+        "description": "A small river named Duden flows by their place and supplies",
+        "price": 5.90,
+        "category": "Coffee",
+        "image": "/images/menu-1.jpg",
+    },
+    {
+        "id": 2,
+        "name": "Grilled Beef",
+        "description": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.",
+        "price": 2.90,
+        "category": "Main Dish",
+        "image": "/images/dish-1.jpg",
+    },
+    {
+        "id": 3,
+        "name": "Lemonade Juice",
+        "description": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.",
+        "price": 2.90,
+        "category": "Drinks",
+        "image": "/images/drink-1.jpg",
+    },
+    {
+        "id": 4,
+        "name": "Pineapple Juice",
+        "description": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.",
+        "price": 2.90,
+        "category": "Drinks",
+        "image": "/images/drink-2.jpg",
+    },
+    {
+        "id": 5,
+        "name": "Soda Drinks",
+        "description": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.",
+        "price": 2.90,
+        "category": "Drinks",
+        "image": "/images/drink-3.jpg",
+    },
+    {
+        "id": 6,
+        "name": "Hot Cake Honey",
+        "description": "Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.",
+        "price": 2.90,
+        "category": "Desserts",
+        "image": "/images/dessert-1.jpg",
+    },
+]
+
+BLOG_POSTS = [
+    {
+        "id": 1,
+        "title": "Coffee Testing Day",
+        "excerpt": "A small river named Duden flows by their place and supplies it with the necessary regelialia.",
+        "author": "Admin",
+        "date": "Sept 10, 2018",
+        "image": "/images/image_1.jpg",
+    },
+    {
+        "id": 2,
+        "title": "Coffee Testing Day",
+        "excerpt": "A small river named Duden flows by their place and supplies it with the necessary regelialia.",
+        "author": "Admin",
+        "date": "Sept 10, 2018",
+        "image": "/images/image_2.jpg",
+    },
+    {
+        "id": 3,
+        "title": "Coffee Testing Day",
+        "excerpt": "A small river named Duden flows by their place and supplies it with the necessary regelialia.",
+        "author": "Admin",
+        "date": "Sept 10, 2018",
+        "image": "/images/image_3.jpg",
+    },
+]
