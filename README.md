@@ -67,12 +67,14 @@ npm run dev
 
 - Website: http://localhost:3000 (or the port shown in the terminal, e.g. 3001)
 
-Production build:
+Production build (fastest — all pages are pre-rendered with SSG/SSR and served as static HTML):
 
 ```powershell
 npm run build
-npm run start
+npx next start -p 3001
 ```
+
+> Use production mode instead of `npm run dev` for fast rendering. In dev mode Next.js compiles each page on first visit, which feels slow. The production build pre-renders every page (see `○ (Static)` in build output) and the vendor libraries are bundled into a single `public/vendor/vendor.bundle.js` loaded before hydration.
 
 ## API Endpoints
 

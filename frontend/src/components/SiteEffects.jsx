@@ -4,22 +4,7 @@ import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { createAppointment, sendContactMessage, createOrder } from '@/lib/api';
 
-const VENDOR_SCRIPTS = [
-  '/vendor/jquery.min.js',
-  '/vendor/jquery-migrate-3.0.1.min.js',
-  '/vendor/popper.min.js',
-  '/vendor/bootstrap.min.js',
-  '/vendor/jquery.easing.1.3.js',
-  '/vendor/jquery.waypoints.min.js',
-  '/vendor/jquery.stellar.min.js',
-  '/vendor/owl.carousel.min.js',
-  '/vendor/jquery.magnific-popup.min.js',
-  '/vendor/aos.js',
-  '/vendor/jquery.animateNumber.min.js',
-  '/vendor/bootstrap-datepicker.js',
-  '/vendor/jquery.timepicker.min.js',
-  '/vendor/scrollax.min.js',
-];
+const VENDOR_BUNDLE = '/vendor/vendor.bundle.js';
 
 const GOOGLE_MAPS_URL =
   'https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false';
@@ -41,12 +26,16 @@ function loadScript(src) {
 
 function loadVendorScripts() {
   if (typeof window === 'undefined') return Promise.resolve();
+  if (
+    window.jQuery &&
+    window.jQuery.fn &&
+    window.jQuery.fn.owlCarousel &&
+    window.AOS
+  ) {
+    return Promise.resolve();
+  }
   if (!window.__coffeeVendorPromise) {
-    window.__coffeeVendorPromise = (async () => {
-      for (const src of VENDOR_SCRIPTS) {
-        await loadScript(src);
-      }
-    })();
+    window.__coffeeVendorPromise = loadScript(VENDOR_BUNDLE);
   }
   return window.__coffeeVendorPromise;
 }
@@ -212,25 +201,6 @@ function initGlobalBehaviours($) {
     }
   }, 1);
 
-  $('nav .dropdown').hover(
-    function () {
-      const $this = $(this);
-      $this.addClass('show');
-      $this.find('> a').attr('aria-expanded', true);
-      $this.find('.dropdown-menu').addClass('show');
-    },
-    function () {
-      const $this = $(this);
-      $this.removeClass('show');
-      $this.find('> a').attr('aria-expanded', false);
-      $this.find('.dropdown-menu').removeClass('show');
-    }
-  );
-
-  $('#dropdown04').on('show.bs.dropdown', function () {
-    console.log('show');
-  });
-
   $(window).scroll(function () {
     const $w = $(this);
     const st = $w.scrollTop();
@@ -383,8 +353,8 @@ function initPage($) {
     autoplayHoverPause: false,
     items: 1,
     navText: [
-      "<span class='ion-md-arrow-back'></span>",
-      "<span class='ion-chevron-right'></span>",
+      "<span class='fa-solid fa-arrow-left'></span>",
+      "<span class='fa-solid fa-chevron-right'></span>",
     ],
     responsive: {
       0: { items: 1, nav: false },
@@ -402,8 +372,8 @@ function initPage($) {
     stagePadding: 0,
     nav: true,
     navText: [
-      '<span class="ion-ios-arrow-back">',
-      '<span class="ion-ios-arrow-forward">',
+      '<span class="fa-solid fa-arrow-left"></span>',
+      '<span class="fa-solid fa-arrow-right"></span>',
     ],
     responsive: {
       0: { items: 1, stagePadding: 0 },

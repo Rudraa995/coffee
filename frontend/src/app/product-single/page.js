@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function ProductSinglePage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function ProductSinglePage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">Product Detail</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span>Product Detail</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span>Product Detail</span></p>
             </div>
 
           </div>
@@ -34,7 +35,7 @@ export default function ProductSinglePage() {
 							<div className="col-md-6">
 								<div className="form-group d-flex">
 		              <div className="select-wrap">
-	                  <div className="icon"><span className="ion-ios-arrow-down"></span></div>
+	                  <div className="icon"><span className="fa-solid fa-chevron-down"></span></div>
 	                  <select name="" id="" className="form-control">
 	                  	<option value="">Small</option>
 	                    <option value="">Medium</option>
@@ -48,18 +49,18 @@ export default function ProductSinglePage() {
 							<div className="input-group col-md-6 d-flex mb-3">
 	             	<span className="input-group-btn mr-2">
 	                	<button type="button" className="quantity-left-minus btn" data-type="minus" data-field="">
-	                   <i className="icon-minus"></i>
+	                   <i className="fa-solid fa-minus"></i>
 	                	</button>
 	            		</span>
 	             	<input type="text" id="quantity" name="quantity" className="form-control input-number" defaultValue="1" min="1" max="100" />
 	             	<span className="input-group-btn ml-2">
 	                	<button type="button" className="quantity-right-plus btn" data-type="plus" data-field="">
-	                     <i className="icon-plus"></i>
+	                     <i className="fa-solid fa-plus"></i>
 	                 </button>
 	             	</span>
 	          	</div>
           	</div>
-          	<p><a href="/cart" className="btn btn-primary py-3 px-5">Add to Cart</a></p>
+          	<p><Link href="/cart" className="btn btn-primary py-3 px-5">Add to Cart</Link></p>
     			</div>
     		</div>
     	</div>

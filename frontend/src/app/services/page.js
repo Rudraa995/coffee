@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function ServicesPage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function ServicesPage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">Services</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span>Services</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span>Services</span></p>
             </div>
 
           </div>
@@ -24,7 +25,7 @@ export default function ServicesPage() {
           <div className="col-md-4 ftco-animate">
             <div className="media d-block text-center block-6 services">
               <div className="icon d-flex justify-content-center align-items-center mb-5">
-              	<span className="flaticon-choices"></span>
+              	<span className="fa-solid fa-list-check"></span>
               </div>
               <div className="media-body">
                 <h3 className="heading">Easy to Order</h3>
@@ -35,7 +36,7 @@ export default function ServicesPage() {
           <div className="col-md-4 ftco-animate">
             <div className="media d-block text-center block-6 services">
               <div className="icon d-flex justify-content-center align-items-center mb-5">
-              	<span className="flaticon-delivery-truck"></span>
+              	<span className="fa-solid fa-truck-fast"></span>
               </div>
               <div className="media-body">
                 <h3 className="heading">Fastest Delivery</h3>
@@ -46,7 +47,7 @@ export default function ServicesPage() {
           <div className="col-md-4 ftco-animate">
             <div className="media d-block text-center block-6 services">
               <div className="icon d-flex justify-content-center align-items-center mb-5">
-              	<span className="flaticon-coffee-bean"></span></div>
+              	<span className="fa-solid fa-mug-hot"></span></div>
               <div className="media-body">
                 <h3 className="heading">Quality Coffee</h3>
                 <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>

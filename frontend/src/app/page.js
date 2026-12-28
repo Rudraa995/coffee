@@ -1,17 +1,23 @@
+import Link from 'next/link';
 export default function IndexPage() {
   return (
     <>
-<section className="home-slider owl-carousel">
+<div className="home-hero-shell">
+    <section className="home-slider home-hero owl-carousel">
       <div className="slider-item" style={{ backgroundImage: "url('/images/bg_1.jpg')" }}>
       	<div className="overlay"></div>
         <div className="container">
-          <div className="row slider-text justify-content-center align-items-center" data-scrollax-parent="true">
+          <div className="row slider-text align-items-center" data-scrollax-parent="true">
 
-            <div className="col-md-8 col-sm-12 text-center ftco-animate">
-            	<span className="subheading">Welcome</span>
-              <h1 className="mb-4">The Best Coffee Testing Experience</h1>
-              <p className="mb-4 mb-md-5">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
-              <p><a href="#" className="btn btn-primary p-3 px-xl-4 py-xl-3">Order Now</a> <a href="#" className="btn btn-white btn-outline-white p-3 px-xl-4 py-xl-3">View Menu</a></p>
+            <div className="col-lg-6 col-md-12 hero-content ftco-animate">
+              <h1 className="mb-4">The Best <span className="accent-word">Coffee</span> Testing Experience</h1>
+              <p className="hero-copy mb-4 mb-md-5">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+              <p className="hero-buttons mb-0"><a href="#" className="btn btn-primary hero-btn">Order Now</a> <a href="#" className="btn btn-white btn-outline-white hero-btn">View Menu</a></p>
+            </div>
+            <div className="col-lg-6 col-md-12 hero-visual ftco-animate">
+              <div className="hero-image-wrap">
+                <img src="/images/bg_2.jpg" alt="" className="hero-cup-image" />
+              </div>
             </div>
 
           </div>
@@ -21,13 +27,17 @@ export default function IndexPage() {
       <div className="slider-item" style={{ backgroundImage: "url('/images/bg_2.jpg')" }}>
       	<div className="overlay"></div>
         <div className="container">
-          <div className="row slider-text justify-content-center align-items-center" data-scrollax-parent="true">
+          <div className="row slider-text align-items-center" data-scrollax-parent="true">
 
-            <div className="col-md-8 col-sm-12 text-center ftco-animate">
-            	<span className="subheading">Welcome</span>
-              <h1 className="mb-4">Amazing Taste &amp; Beautiful Place</h1>
-              <p className="mb-4 mb-md-5">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
-              <p><a href="#" className="btn btn-primary p-3 px-xl-4 py-xl-3">Order Now</a> <a href="#" className="btn btn-white btn-outline-white p-3 px-xl-4 py-xl-3">View Menu</a></p>
+            <div className="col-lg-6 col-md-12 hero-content ftco-animate">
+              <h1 className="mb-4">Amazing Taste &amp; <span className="accent-word">Beautiful</span> Place</h1>
+              <p className="hero-copy mb-4 mb-md-5">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+              <p className="hero-buttons mb-0"><a href="#" className="btn btn-primary hero-btn">Order Now</a> <a href="#" className="btn btn-white btn-outline-white hero-btn">View Menu</a></p>
+            </div>
+            <div className="col-lg-6 col-md-12 hero-visual ftco-animate">
+              <div className="hero-image-wrap">
+                <img src="/images/bg_2.jpg" alt="" className="hero-cup-image" />
+              </div>
             </div>
 
           </div>
@@ -37,13 +47,17 @@ export default function IndexPage() {
       <div className="slider-item" style={{ backgroundImage: "url('/images/bg_3.jpg')" }}>
       	<div className="overlay"></div>
         <div className="container">
-          <div className="row slider-text justify-content-center align-items-center" data-scrollax-parent="true">
+          <div className="row slider-text align-items-center" data-scrollax-parent="true">
 
-            <div className="col-md-8 col-sm-12 text-center ftco-animate">
-            	<span className="subheading">Welcome</span>
-              <h1 className="mb-4">Creamy Hot and Ready to Serve</h1>
-              <p className="mb-4 mb-md-5">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
-              <p><a href="#" className="btn btn-primary p-3 px-xl-4 py-xl-3">Order Now</a> <a href="#" className="btn btn-white btn-outline-white p-3 px-xl-4 py-xl-3">View Menu</a></p>
+            <div className="col-lg-6 col-md-12 hero-content ftco-animate">
+              <h1 className="mb-4"><span className="accent-word">Creamy</span> Hot and Ready to Serve</h1>
+              <p className="hero-copy mb-4 mb-md-5">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+              <p className="hero-buttons mb-0"><a href="#" className="btn btn-primary hero-btn">Order Now</a> <a href="#" className="btn btn-white btn-outline-white hero-btn">View Menu</a></p>
+            </div>
+            <div className="col-lg-6 col-md-12 hero-visual ftco-animate">
+              <div className="hero-image-wrap">
+                <img src="/images/bg_2.jpg" alt="" className="hero-cup-image" />
+              </div>
             </div>
 
           </div>
@@ -51,27 +65,43 @@ export default function IndexPage() {
       </div>
     </section>
 
+    <div className="hero-socials" aria-label="Social media">
+      <a href="#" aria-label="Facebook">
+        <i className="fa-brands fa-facebook-f" aria-hidden="true"></i>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <i className="fa-brands fa-instagram" aria-hidden="true"></i>
+      </a>
+      <a href="#" aria-label="Twitter">
+        <i className="fa-brands fa-twitter" aria-hidden="true"></i>
+      </a>
+      <a href="#" aria-label="Yelp">
+        <i className="fa-brands fa-yelp" aria-hidden="true"></i>
+      </a>
+    </div>
+    </div>
+
     <section className="ftco-intro">
     	<div className="container-wrap">
     		<div className="wrap d-md-flex align-items-xl-end">
 	    		<div className="info">
 	    			<div className="row no-gutters">
 	    				<div className="col-md-4 d-flex ftco-animate">
-	    					<div className="icon"><span className="icon-phone"></span></div>
+	    					<div className="icon"><span className="fa-solid fa-phone"></span></div>
 	    					<div className="text">
 	    						<h3>000 (123) 456 7890</h3>
 	    						<p>A small river named Duden flows by their place and supplies.</p>
 	    					</div>
 	    				</div>
 	    				<div className="col-md-4 d-flex ftco-animate">
-	    					<div className="icon"><span className="icon-my_location"></span></div>
+	    					<div className="icon"><span className="fa-solid fa-location-dot"></span></div>
 	    					<div className="text">
 	    						<h3>198 West 21th Street</h3>
 	    						<p>	203 Fake St. Mountain View, San Francisco, California, USA</p>
 	    					</div>
 	    				</div>
 	    				<div className="col-md-4 d-flex ftco-animate">
-	    					<div className="icon"><span className="icon-clock-o"></span></div>
+	    					<div className="icon"><span className="fa-solid fa-clock"></span></div>
 	    					<div className="text">
 	    						<h3>Open Monday-Friday</h3>
 	    						<p>8:00am - 9:00pm</p>
@@ -93,13 +123,13 @@ export default function IndexPage() {
 	    				<div className="d-md-flex">
 		    				<div className="form-group">
 		    					<div className="input-wrap">
-		            		<div className="icon"><span className="ion-md-calendar"></span></div>
+		            		<div className="icon"><span className="fa-solid fa-calendar-days"></span></div>
 		            		<input type="text" className="form-control appointment_date" placeholder="Date" />
 	            		</div>
 		    				</div>
 		    				<div className="form-group ml-md-4">
 		    					<div className="input-wrap">
-		            		<div className="icon"><span className="ion-ios-clock"></span></div>
+		            		<div className="icon"><span className="fa-solid fa-clock"></span></div>
 		            		<input type="text" className="form-control appointment_time" placeholder="Time" />
 	            		</div>
 		    				</div>
@@ -142,7 +172,7 @@ export default function IndexPage() {
           <div className="col-md-4 ftco-animate">
             <div className="media d-block text-center block-6 services">
               <div className="icon d-flex justify-content-center align-items-center mb-5">
-              	<span className="flaticon-choices"></span>
+              	<span className="fa-solid fa-list-check"></span>
               </div>
               <div className="media-body">
                 <h3 className="heading">Easy to Order</h3>
@@ -153,7 +183,7 @@ export default function IndexPage() {
           <div className="col-md-4 ftco-animate">
             <div className="media d-block text-center block-6 services">
               <div className="icon d-flex justify-content-center align-items-center mb-5">
-              	<span className="flaticon-delivery-truck"></span>
+              	<span className="fa-solid fa-truck-fast"></span>
               </div>
               <div className="media-body">
                 <h3 className="heading">Fastest Delivery</h3>
@@ -164,7 +194,7 @@ export default function IndexPage() {
           <div className="col-md-4 ftco-animate">
             <div className="media d-block text-center block-6 services">
               <div className="icon d-flex justify-content-center align-items-center mb-5">
-              	<span className="flaticon-coffee-bean"></span></div>
+              	<span className="fa-solid fa-mug-hot"></span></div>
               <div className="media-body">
                 <h3 className="heading">Quality Coffee</h3>
                 <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
@@ -223,7 +253,7 @@ export default function IndexPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="100">0</strong>
 		              	<span>Coffee Branches</span>
 		              </div>
@@ -232,7 +262,7 @@ export default function IndexPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="85">0</strong>
 		              	<span>Number of Awards</span>
 		              </div>
@@ -241,7 +271,7 @@ export default function IndexPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="10567">0</strong>
 		              	<span>Happy Customer</span>
 		              </div>
@@ -250,7 +280,7 @@ export default function IndexPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="900">0</strong>
 		              	<span>Staff</span>
 		              </div>
@@ -326,28 +356,28 @@ export default function IndexPage() {
 					<div className="col-md-3 ftco-animate">
 						<a href="gallery.html" className="gallery img d-flex align-items-center" style={{ backgroundImage: "url('/images/gallery-1.jpg')" }}>
 							<div className="icon mb-4 d-flex align-items-center justify-content-center">
-    						<span className="icon-search"></span>
+    						<span className="fa-solid fa-magnifying-glass"></span>
     					</div>
 						</a>
 					</div>
 					<div className="col-md-3 ftco-animate">
 						<a href="gallery.html" className="gallery img d-flex align-items-center" style={{ backgroundImage: "url('/images/gallery-2.jpg')" }}>
 							<div className="icon mb-4 d-flex align-items-center justify-content-center">
-    						<span className="icon-search"></span>
+    						<span className="fa-solid fa-magnifying-glass"></span>
     					</div>
 						</a>
 					</div>
 					<div className="col-md-3 ftco-animate">
 						<a href="gallery.html" className="gallery img d-flex align-items-center" style={{ backgroundImage: "url('/images/gallery-3.jpg')" }}>
 							<div className="icon mb-4 d-flex align-items-center justify-content-center">
-    						<span className="icon-search"></span>
+    						<span className="fa-solid fa-magnifying-glass"></span>
     					</div>
 						</a>
 					</div>
 					<div className="col-md-3 ftco-animate">
 						<a href="gallery.html" className="gallery img d-flex align-items-center" style={{ backgroundImage: "url('/images/gallery-4.jpg')" }}>
 							<div className="icon mb-4 d-flex align-items-center justify-content-center">
-    						<span className="icon-search"></span>
+    						<span className="fa-solid fa-magnifying-glass"></span>
     					</div>
 						</a>
 					</div>
@@ -355,151 +385,6 @@ export default function IndexPage() {
     	</div>
     </section>
 
-		<section className="ftco-menu">
-    	<div className="container">
-    		<div className="row justify-content-center mb-5">
-          <div className="col-md-7 heading-section text-center ftco-animate">
-          	<span className="subheading">Discover</span>
-            <h2 className="mb-4">Our Products</h2>
-            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
-          </div>
-        </div>
-    		<div className="row d-md-flex">
-	    		<div className="col-lg-12 ftco-animate p-md-5">
-		    		<div className="row">
-		          <div className="col-md-12 nav-link-wrap mb-5">
-		            <div className="nav ftco-animate nav-pills justify-content-center" id="v-pills-tab" role="tablist" aria-orientation="vertical">
-		              <a className="nav-link active" id="v-pills-1-tab" data-toggle="pill" href="#v-pills-1" role="tab" aria-controls="v-pills-1" aria-selected="true">Main Dish</a>
-
-		              <a className="nav-link" id="v-pills-2-tab" data-toggle="pill" href="#v-pills-2" role="tab" aria-controls="v-pills-2" aria-selected="false">Drinks</a>
-
-		              <a className="nav-link" id="v-pills-3-tab" data-toggle="pill" href="#v-pills-3" role="tab" aria-controls="v-pills-3" aria-selected="false">Desserts</a>
-		            </div>
-		          </div>
-		          <div className="col-md-12 d-flex align-items-center">
-
-		            <div className="tab-content ftco-animate" id="v-pills-tabContent">
-
-		              <div className="tab-pane fade show active" id="v-pills-1" role="tabpanel" aria-labelledby="v-pills-1-tab">
-		              	<div className="row">
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-1.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Grilled Beef</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-2.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Grilled Beef</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-3.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Grilled Beef</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              	</div>
-		              </div>
-
-		              <div className="tab-pane fade" id="v-pills-2" role="tabpanel" aria-labelledby="v-pills-2-tab">
-		                <div className="row">
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-1.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Lemonade Juice</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-2.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Pineapple Juice</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-3.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Soda Drinks</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              	</div>
-		              </div>
-
-		              <div className="tab-pane fade" id="v-pills-3" role="tabpanel" aria-labelledby="v-pills-3-tab">
-		                <div className="row">
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-1.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Hot Cake Honey</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-2.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Hot Cake Honey</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              		<div className="col-md-4 text-center">
-		              			<div className="menu-wrap">
-		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-3.jpg')" }}></a>
-		              				<div className="text">
-		              					<h3><a href="#">Hot Cake Honey</a></h3>
-		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
-		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="#" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
-		              				</div>
-		              			</div>
-		              		</div>
-		              	</div>
-		              </div>
-		            </div>
-		          </div>
-		        </div>
-		      </div>
-		    </div>
-    	</div>
-    </section>
 
     <section className="ftco-section img" id="ftco-testimony" style={{ backgroundImage: "url('/images/bg_1.jpg')" }} data-stellar-background-ratio="0.5">
     	<div className="overlay"></div>
@@ -594,13 +479,13 @@ export default function IndexPage() {
         <div className="row d-flex">
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_1.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_1.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 10, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">The Delicious Pizza</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -609,13 +494,13 @@ export default function IndexPage() {
           </div>
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_2.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_2.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 10, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">The Delicious Pizza</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -624,13 +509,13 @@ export default function IndexPage() {
           </div>
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_3.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_3.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 10, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">The Delicious Pizza</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -642,54 +527,6 @@ export default function IndexPage() {
     </section>
 
 
-		<section className="ftco-appointment">
-			<div className="overlay"></div>
-    	<div className="container-wrap">
-    		<div className="row no-gutters d-md-flex align-items-center">
-    			<div className="col-md-6 d-flex align-self-stretch">
-    				<div id="map"></div>
-    			</div>
-	    		<div className="col-md-6 appointment ftco-animate">
-	    			<h3 className="mb-3">Book a Table</h3>
-	    			<form action="#" className="appointment-form">
-	    				<div className="d-md-flex">
-		    				<div className="form-group">
-		    					<input type="text" className="form-control" placeholder="First Name" />
-		    				</div>
-		    				<div className="form-group ml-md-4">
-		    					<input type="text" className="form-control" placeholder="Last Name" />
-		    				</div>
-	    				</div>
-	    				<div className="d-md-flex">
-		    				<div className="form-group">
-		    					<div className="input-wrap">
-		            		<div className="icon"><span className="ion-md-calendar"></span></div>
-		            		<input type="text" className="form-control appointment_date" placeholder="Date" />
-	            		</div>
-		    				</div>
-		    				<div className="form-group ml-md-4">
-		    					<div className="input-wrap">
-		            		<div className="icon"><span className="ion-ios-clock"></span></div>
-		            		<input type="text" className="form-control appointment_time" placeholder="Time" />
-	            		</div>
-		    				</div>
-		    				<div className="form-group ml-md-4">
-		    					<input type="text" className="form-control" placeholder="Phone" />
-		    				</div>
-	    				</div>
-	    				<div className="d-md-flex">
-	    					<div className="form-group">
-		              <textarea name="" id="" cols="30" rows="2" className="form-control" placeholder="Message"></textarea>
-		            </div>
-		            <div className="form-group ml-md-4">
-		              <input type="submit" value="Appointment" className="btn btn-primary py-3 px-4" />
-		            </div>
-	    				</div>
-	    			</form>
-	    		</div>
-    		</div>
-    	</div>
-    </section>
     </>
   );
 }

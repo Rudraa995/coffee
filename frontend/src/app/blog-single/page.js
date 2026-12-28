@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function BlogSinglePage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function BlogSinglePage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">Blog Details</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span className="mr-2"><a href="/blog">Blog</a></span> <span>Blog Single</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span className="mr-2"><Link href="/blog">Blog</Link></span> <span>Blog Single</span></p>
             </div>
 
           </div>
@@ -175,7 +176,7 @@ export default function BlogSinglePage() {
               <form action="#" className="search-form">
                 <div className="form-group">
                 	<div className="icon">
-	                  <span className="icon-search"></span>
+	                  <span className="fa-solid fa-magnifying-glass"></span>
                   </div>
                   <input type="text" className="form-control" placeholder="Search..." />
                 </div>
@@ -200,9 +201,9 @@ export default function BlogSinglePage() {
                 <div className="text">
                   <h3 className="heading"><a href="#">Even the all-powerful Pointing has no control about the blind texts</a></h3>
                   <div className="meta">
-                    <div><a href="#"><span className="icon-calendar"></span> July 12, 2018</a></div>
-                    <div><a href="#"><span className="icon-person"></span> Admin</a></div>
-                    <div><a href="#"><span className="icon-chat"></span> 19</a></div>
+                    <div><a href="#"><span className="fa-solid fa-calendar-days"></span> July 12, 2018</a></div>
+                    <div><a href="#"><span className="fa-solid fa-user"></span> Admin</a></div>
+                    <div><a href="#"><span className="fa-solid fa-comment-dots"></span> 19</a></div>
                   </div>
                 </div>
               </div>
@@ -211,9 +212,9 @@ export default function BlogSinglePage() {
                 <div className="text">
                   <h3 className="heading"><a href="#">Even the all-powerful Pointing has no control about the blind texts</a></h3>
                   <div className="meta">
-                    <div><a href="#"><span className="icon-calendar"></span> July 12, 2018</a></div>
-                    <div><a href="#"><span className="icon-person"></span> Admin</a></div>
-                    <div><a href="#"><span className="icon-chat"></span> 19</a></div>
+                    <div><a href="#"><span className="fa-solid fa-calendar-days"></span> July 12, 2018</a></div>
+                    <div><a href="#"><span className="fa-solid fa-user"></span> Admin</a></div>
+                    <div><a href="#"><span className="fa-solid fa-comment-dots"></span> 19</a></div>
                   </div>
                 </div>
               </div>
@@ -222,9 +223,9 @@ export default function BlogSinglePage() {
                 <div className="text">
                   <h3 className="heading"><a href="#">Even the all-powerful Pointing has no control about the blind texts</a></h3>
                   <div className="meta">
-                    <div><a href="#"><span className="icon-calendar"></span> July 12, 2018</a></div>
-                    <div><a href="#"><span className="icon-person"></span> Admin</a></div>
-                    <div><a href="#"><span className="icon-chat"></span> 19</a></div>
+                    <div><a href="#"><span className="fa-solid fa-calendar-days"></span> July 12, 2018</a></div>
+                    <div><a href="#"><span className="fa-solid fa-user"></span> Admin</a></div>
+                    <div><a href="#"><span className="fa-solid fa-comment-dots"></span> 19</a></div>
                   </div>
                 </div>
               </div>

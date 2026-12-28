@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function ShopPage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function ShopPage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">Order Online</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span>Shop</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span>Shop</span></p>
             </div>
 
           </div>
@@ -45,10 +46,10 @@ export default function ShopPage() {
 						        		<div className="menu-entry">
 						    					<a href="#" className="img" style={{ backgroundImage: "url('/images/menu-1.jpg')" }}></a>
 						    					<div className="text text-center pt-4">
-						    						<h3><a href="/product-single">Coffee Capuccino</a></h3>
+						    						<h3><Link href="/product-single">Coffee Capuccino</Link></h3>
 						    						<p>A small river named Duden flows by their place and supplies</p>
 						    						<p className="price"><span>$5.90</span></p>
-						    						<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</a></p>
+						    						<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</Link></p>
 						    					</div>
 						    				</div>
 						        	</div>
@@ -56,10 +57,10 @@ export default function ShopPage() {
 						        		<div className="menu-entry">
 						    					<a href="#" className="img" style={{ backgroundImage: "url('/images/menu-2.jpg')" }}></a>
 						    					<div className="text text-center pt-4">
-						    						<h3><a href="/product-single">Coffee Capuccino</a></h3>
+						    						<h3><Link href="/product-single">Coffee Capuccino</Link></h3>
 						    						<p>A small river named Duden flows by their place and supplies</p>
 						    						<p className="price"><span>$5.90</span></p>
-						    						<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</a></p>
+						    						<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</Link></p>
 						    					</div>
 						    				</div>
 						        	</div>
@@ -67,10 +68,10 @@ export default function ShopPage() {
 						        		<div className="menu-entry">
 						    					<a href="#" className="img" style={{ backgroundImage: "url('/images/menu-3.jpg')" }}></a>
 						    					<div className="text text-center pt-4">
-						    						<h3><a href="/product-single">Coffee Capuccino</a></h3>
+						    						<h3><Link href="/product-single">Coffee Capuccino</Link></h3>
 						    						<p>A small river named Duden flows by their place and supplies</p>
 						    						<p className="price"><span>$5.90</span></p>
-						    						<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</a></p>
+						    						<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</Link></p>
 						    					</div>
 						    				</div>
 						        	</div>
@@ -78,10 +79,10 @@ export default function ShopPage() {
 						        		<div className="menu-entry">
 						    					<a href="#" className="img" style={{ backgroundImage: "url('/images/menu-4.jpg')" }}></a>
 						    					<div className="text text-center pt-4">
-						    						<h3><a href="/product-single">Coffee Capuccino</a></h3>
+						    						<h3><Link href="/product-single">Coffee Capuccino</Link></h3>
 						    						<p>A small river named Duden flows by their place and supplies</p>
 						    						<p className="price"><span>$5.90</span></p>
-						    						<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</a></p>
+						    						<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to Cart</Link></p>
 						    					</div>
 						    				</div>
 						        	</div>
@@ -94,10 +95,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-1.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Grilled Beef</a></h3>
+		              					<h3><Link href="/product-single">Grilled Beef</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -105,10 +106,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-2.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Grilled Beef</a></h3>
+		              					<h3><Link href="/product-single">Grilled Beef</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -116,10 +117,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-3.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Grilled Beef</a></h3>
+		              					<h3><Link href="/product-single">Grilled Beef</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -127,10 +128,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-4.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Grilled Beef</a></h3>
+		              					<h3><Link href="/product-single">Grilled Beef</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -138,10 +139,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-5.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Grilled Beef</a></h3>
+		              					<h3><Link href="/product-single">Grilled Beef</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -149,10 +150,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dish-6.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Grilled Beef</a></h3>
+		              					<h3><Link href="/product-single">Grilled Beef</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -165,10 +166,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-1.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Lemonade Juice</a></h3>
+		              					<h3><Link href="/product-single">Lemonade Juice</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -176,10 +177,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-2.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Pineapple Juice</a></h3>
+		              					<h3><Link href="/product-single">Pineapple Juice</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -187,10 +188,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-3.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Soda Drinks</a></h3>
+		              					<h3><Link href="/product-single">Soda Drinks</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -198,10 +199,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-4.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Lemonade Juice</a></h3>
+		              					<h3><Link href="/product-single">Lemonade Juice</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -209,10 +210,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-5.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Pineapple Juice</a></h3>
+		              					<h3><Link href="/product-single">Pineapple Juice</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -220,10 +221,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/drink-6.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Soda Drinks</a></h3>
+		              					<h3><Link href="/product-single">Soda Drinks</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -236,10 +237,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-1.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Hot Cake Honey</a></h3>
+		              					<h3><Link href="/product-single">Hot Cake Honey</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -247,10 +248,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-2.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Hot Cake Honey</a></h3>
+		              					<h3><Link href="/product-single">Hot Cake Honey</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -258,10 +259,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-3.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Hot Cake Honey</a></h3>
+		              					<h3><Link href="/product-single">Hot Cake Honey</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -269,10 +270,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-4.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Hot Cake Honey</a></h3>
+		              					<h3><Link href="/product-single">Hot Cake Honey</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -280,10 +281,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-5.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Hot Cake Honey</a></h3>
+		              					<h3><Link href="/product-single">Hot Cake Honey</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>
@@ -291,10 +292,10 @@ export default function ShopPage() {
 		              			<div className="menu-wrap">
 		              				<a href="#" className="menu-img img mb-4" style={{ backgroundImage: "url('/images/dessert-6.jpg')" }}></a>
 		              				<div className="text">
-		              					<h3><a href="/product-single">Hot Cake Honey</a></h3>
+		              					<h3><Link href="/product-single">Hot Cake Honey</Link></h3>
 		              					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
 		              					<p className="price"><span>$2.90</span></p>
-		              					<p><a href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</a></p>
+		              					<p><Link href="/cart" className="btn btn-primary btn-outline-primary">Add to cart</Link></p>
 		              				</div>
 		              			</div>
 		              		</div>

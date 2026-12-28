@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function AboutPage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function AboutPage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">About Us</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span>About</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span>About</span></p>
             </div>
 
           </div>
@@ -163,7 +164,7 @@ export default function AboutPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="100">0</strong>
 		              	<span>Coffee Branches</span>
 		              </div>
@@ -172,7 +173,7 @@ export default function AboutPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="85">0</strong>
 		              	<span>Number of Awards</span>
 		              </div>
@@ -181,7 +182,7 @@ export default function AboutPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="10567">0</strong>
 		              	<span>Happy Customer</span>
 		              </div>
@@ -190,7 +191,7 @@ export default function AboutPage() {
 		          <div className="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
 		            <div className="block-18 text-center">
 		              <div className="text">
-		              	<div className="icon"><span className="flaticon-coffee-cup"></span></div>
+		              	<div className="icon"><span className="fa-solid fa-mug-saucer"></span></div>
 		              	<strong className="number" data-number="900">0</strong>
 		              	<span>Staff</span>
 		              </div>

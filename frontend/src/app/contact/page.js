@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function ContactPage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function ContactPage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">Contact Us</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span>Contact</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span>Contact</span></p>
             </div>
 
           </div>

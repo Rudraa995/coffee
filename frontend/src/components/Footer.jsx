@@ -14,17 +14,17 @@ export default function Footer() {
               <ul className="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
                 <li className="ftco-animate">
                   <a href="#">
-                    <span className="icon-twitter"></span>
+                    <span className="fa-brands fa-twitter"></span>
                   </a>
                 </li>
                 <li className="ftco-animate">
                   <a href="#">
-                    <span className="icon-facebook"></span>
+                    <span className="fa-brands fa-facebook-f"></span>
                   </a>
                 </li>
                 <li className="ftco-animate">
                   <a href="#">
-                    <span className="icon-instagram"></span>
+                    <span className="fa-brands fa-instagram"></span>
                   </a>
                 </li>
               </ul>
@@ -47,17 +47,17 @@ export default function Footer() {
                   <div className="meta">
                     <div>
                       <a href="#">
-                        <span className="icon-calendar"></span> Sept 15, 2018
+                        <span className="fa-solid fa-calendar-days"></span> Sept 15, 2018
                       </a>
                     </div>
                     <div>
                       <a href="#">
-                        <span className="icon-person"></span> Admin
+                        <span className="fa-solid fa-user"></span> Admin
                       </a>
                     </div>
                     <div>
                       <a href="#">
-                        <span className="icon-chat"></span> 19
+                        <span className="fa-solid fa-comment-dots"></span> 19
                       </a>
                     </div>
                   </div>
@@ -77,17 +77,17 @@ export default function Footer() {
                   <div className="meta">
                     <div>
                       <a href="#">
-                        <span className="icon-calendar"></span> Sept 15, 2018
+                        <span className="fa-solid fa-calendar-days"></span> Sept 15, 2018
                       </a>
                     </div>
                     <div>
                       <a href="#">
-                        <span className="icon-person"></span> Admin
+                        <span className="fa-solid fa-user"></span> Admin
                       </a>
                     </div>
                     <div>
                       <a href="#">
-                        <span className="icon-chat"></span> 19
+                        <span className="fa-solid fa-comment-dots"></span> 19
                       </a>
                     </div>
                   </div>
@@ -128,38 +128,26 @@ export default function Footer() {
               <div className="block-23 mb-3">
                 <ul>
                   <li>
-                    <span className="icon icon-map-marker"></span>
+                    <span className="icon fa-solid fa-location-dot"></span>
                     <span className="text">
                       203 Fake St. Mountain View, San Francisco, California, USA
                     </span>
                   </li>
                   <li>
                     <a href="#">
-                      <span className="icon icon-phone"></span>
+                      <span className="icon fa-solid fa-phone"></span>
                       <span className="text">+2 392 3929 210</span>
                     </a>
                   </li>
                   <li>
                     <a href="#">
-                      <span className="icon icon-envelope"></span>
+                      <span className="icon fa-solid fa-envelope"></span>
                       <span className="text">info@yourdomain.com</span>
                     </a>
                   </li>
                 </ul>
               </div>
             </div>
-          </div>
-        </div>
-        <div className="row">
-          <div className="col-md-12 text-center">
-            <p>
-              Copyright &copy;{new Date().getFullYear()} All rights reserved
-              Coffee Blend | Professionally crafted{' '}
-              <i className="icon-heart" aria-hidden="true"></i> by{' '}
-              <a href="https://www.eaznexora.com" target="_blank">
-                Eaz Nexora
-              </a>
-            </p>
           </div>
         </div>
       </div>

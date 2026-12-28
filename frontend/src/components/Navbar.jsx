@@ -1,9 +1,67 @@
 'use client';
 
+import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 export default function Navbar() {
   const pathname = usePathname();
+  const [theme, setTheme] = useState('dark');
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [shopOpen, setShopOpen] = useState(false);
+  const shopRef = useRef(null);
+
+  useEffect(() => {
+    const current =
+      document.documentElement.getAttribute('data-theme') === 'light'
+        ? 'light'
+        : 'dark';
+    setTheme(current);
+  }, []);
+
+  useEffect(() => {
+    setMenuOpen(false);
+    setShopOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!menuOpen && !shopOpen) return undefined;
+
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false);
+        setShopOpen(false);
+      }
+    };
+
+    const handlePointerDown = (event) => {
+      if (shopOpen && shopRef.current && !shopRef.current.contains(event.target)) {
+        setShopOpen(false);
+      }
+    };
+
+    document.addEventListener('keydown', handleKeyDown);
+    document.addEventListener('pointerdown', handlePointerDown);
+
+    return () => {
+      document.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener('pointerdown', handlePointerDown);
+    };
+  }, [menuOpen, shopOpen]);
+
+  const toggleTheme = () => {
+    const nextTheme = theme === 'light' ? 'dark' : 'light';
+    setTheme(nextTheme);
+    document.documentElement.setAttribute('data-theme', nextTheme);
+    try {
+      window.localStorage.setItem('theme', nextTheme);
+    } catch (err) {
+      // ignore storage errors (private mode, etc.)
+    }
+  };
+
+  const themeLabel =
+    theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode';
 
   const isActive = (key) => {
     switch (key) {
@@ -26,94 +84,174 @@ export default function Navbar() {
 
   const navItem = (key) => `nav-item${isActive(key) ? ' active' : ''}`;
 
+  const closeMenu = () => setMenuOpen(false);
+
+  const handleShopToggle = (event) => {
+    event.preventDefault();
+    if (window.matchMedia('(max-width: 991.98px)').matches) {
+      setShopOpen((open) => !open);
+    } else {
+      setShopOpen(true);
+    }
+  };
+
+  const handleShopPointerEnter = (event) => {
+    if (
+      event.pointerType === 'mouse' &&
+      window.matchMedia('(min-width: 992px)').matches
+    ) {
+      setShopOpen(true);
+    }
+  };
+
+  const handleShopPointerLeave = (event) => {
+    if (
+      event.pointerType === 'mouse' &&
+      window.matchMedia('(min-width: 992px)').matches
+    ) {
+      setShopOpen(false);
+    }
+  };
+
+  const handleMenuToggle = () => {
+    setMenuOpen((open) => !open);
+    setShopOpen(false);
+  };
+
   return (
     <nav
       className={`navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light${pathname === '/' ? ' home-navbar' : ''}`}
       id="ftco-navbar"
     >
-      <div className="container">
-        <a className="navbar-brand" href="/">
-          Coffee<small>Blend</small>
-        </a>
-        <button
-          className="navbar-toggler"
-          type="button"
-          data-toggle="collapse"
-          data-target="#ftco-nav"
-          aria-controls="ftco-nav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
+      <div className="container navbar-shell">
+        <Link className="navbar-brand brand-with-logo" href="/">
+          <img
+            src="/images/logo.png"
+            alt=""
+            className="navbar-brand-logo"
+            width="42"
+            height="42"
+          />
+          <span className="navbar-brand-text">
+            Coffee<small>Blend</small>
+          </span>
+        </Link>
+
+        <div
+          className={`collapse navbar-collapse${menuOpen ? ' show' : ''}`}
+          id="ftco-nav"
         >
-          <span className="oi oi-menu"></span> Menu
-        </button>
-        <div className="collapse navbar-collapse" id="ftco-nav">
-          <ul className="navbar-nav ml-auto">
+          <ul className="navbar-nav main-nav">
             <li className={navItem('home')}>
-              <a href="/" className="nav-link">
+              <Link href="/" className="nav-link" onClick={closeMenu}>
                 Home
-              </a>
+              </Link>
             </li>
             <li className={navItem('menu')}>
-              <a href="/menu" className="nav-link">
+              <Link href="/menu" className="nav-link" onClick={closeMenu}>
                 Menu
-              </a>
+              </Link>
             </li>
             <li className={navItem('services')}>
-              <a href="/services" className="nav-link">
+              <Link href="/services" className="nav-link" onClick={closeMenu}>
                 Services
-              </a>
+              </Link>
             </li>
             <li className={navItem('blog')}>
-              <a href="/blog" className="nav-link">
+              <Link href="/blog" className="nav-link" onClick={closeMenu}>
                 Blog
-              </a>
+              </Link>
             </li>
             <li className={navItem('about')}>
-              <a href="/about" className="nav-link">
+              <Link href="/about" className="nav-link" onClick={closeMenu}>
                 About
-              </a>
+              </Link>
             </li>
-            <li className="nav-item dropdown">
+            <li
+              className={`nav-item dropdown${shopOpen ? ' show' : ''}`}
+              ref={shopRef}
+              onPointerEnter={handleShopPointerEnter}
+              onPointerLeave={handleShopPointerLeave}
+            >
               <a
                 className="nav-link dropdown-toggle"
                 href="/shop"
                 id="dropdown04"
-                data-toggle="dropdown"
                 aria-haspopup="true"
-                aria-expanded="false"
+                aria-expanded={shopOpen}
+                onClick={handleShopToggle}
               >
                 Shop
               </a>
-              <div className="dropdown-menu" aria-labelledby="dropdown04">
-                <a className="dropdown-item" href="/shop">
+              <div
+                className={`dropdown-menu${shopOpen ? ' show' : ''}`}
+                aria-labelledby="dropdown04"
+              >
+                <Link className="dropdown-item" href="/shop" onClick={closeMenu}>
                   Shop
-                </a>
-                <a className="dropdown-item" href="/product-single">
+                </Link>
+                <Link
+                  className="dropdown-item"
+                  href="/product-single"
+                  onClick={closeMenu}
+                >
                   Single Product
-                </a>
-                <a className="dropdown-item" href="/cart">
+                </Link>
+                <Link className="dropdown-item" href="/cart" onClick={closeMenu}>
                   Cart
-                </a>
-                <a className="dropdown-item" href="/checkout">
+                </Link>
+                <Link
+                  className="dropdown-item"
+                  href="/checkout"
+                  onClick={closeMenu}
+                >
                   Checkout
-                </a>
+                </Link>
               </div>
             </li>
             <li className={navItem('contact')}>
-              <a href="/contact" className="nav-link">
+              <Link href="/contact" className="nav-link" onClick={closeMenu}>
                 Contact
-              </a>
-            </li>
-            <li className="nav-item cart">
-              <a href="/cart" className="nav-link">
-                <span className="icon icon-shopping_cart"></span>
-                <span className="bag d-flex justify-content-center align-items-center">
-                  <small>1</small>
-                </span>
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
+
+        <div className="navbar-actions">
+          <Link href="/cart" className="cart-action" aria-label="Cart">
+            <span className="icon fa-solid fa-cart-shopping"></span>
+            <span className="bag d-flex justify-content-center align-items-center">
+              <small>1</small>
+            </span>
+          </Link>
+          <button
+            type="button"
+            className="theme-toggle"
+            onClick={toggleTheme}
+            aria-label={themeLabel}
+            title={themeLabel}
+          >
+            <i
+              className="theme-icon icon-sun fa-solid fa-sun"
+              aria-hidden="true"
+            ></i>
+            <i
+              className="theme-icon icon-moon fa-solid fa-moon"
+              aria-hidden="true"
+            ></i>
+          </button>
+        </div>
+
+        <button
+          className="navbar-toggler"
+          type="button"
+          aria-controls="ftco-nav"
+          aria-expanded={menuOpen}
+          aria-label="Toggle navigation"
+          onClick={handleMenuToggle}
+        >
+          <span className="fa-solid fa-bars"></span> Menu
+        </button>
       </div>
     </nav>
   );

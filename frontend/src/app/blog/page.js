@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function BlogPage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function BlogPage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">Blog</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span>Blog</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span>Blog</span></p>
             </div>
 
           </div>
@@ -23,13 +24,13 @@ export default function BlogPage() {
         <div className="row d-flex">
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_1.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_1.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 28, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">Coffee Testing Day</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -38,13 +39,13 @@ export default function BlogPage() {
           </div>
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_2.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_2.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 28, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">Coffee Testing Day</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -53,13 +54,13 @@ export default function BlogPage() {
           </div>
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_3.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_3.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 28, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">Coffee Testing Day</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -68,13 +69,13 @@ export default function BlogPage() {
           </div>
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_4.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_4.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 28, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">Coffee Testing Day</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -83,13 +84,13 @@ export default function BlogPage() {
           </div>
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_5.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_5.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 28, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">Coffee Testing Day</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
@@ -98,13 +99,13 @@ export default function BlogPage() {
           </div>
           <div className="col-md-4 d-flex ftco-animate">
           	<div className="blog-entry align-self-stretch">
-              <a href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_6.jpg')" }}>
-              </a>
+              <Link href="/blog-single" className="block-20" style={{ backgroundImage: "url('/images/image_6.jpg')" }}>
+              </Link>
               <div className="text py-4 d-block">
               	<div className="meta">
                   <div><a href="#">Sept 28, 2018</a></div>
                   <div><a href="#">Admin</a></div>
-                  <div><a href="#" className="meta-chat"><span className="icon-chat"></span> 3</a></div>
+                  <div><a href="#" className="meta-chat"><span className="fa-solid fa-comment-dots"></span> 3</a></div>
                 </div>
                 <h3 className="heading mt-2"><a href="#">Coffee Testing Day</a></h3>
                 <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>

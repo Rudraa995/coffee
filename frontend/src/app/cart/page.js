@@ -1,3 +1,4 @@
+import Link from 'next/link';
 export default function CartPage() {
   return (
     <>
@@ -10,7 +11,7 @@ export default function CartPage() {
 
             <div className="col-md-7 col-sm-12 text-center ftco-animate">
             	<h1 className="mb-3 mt-5 bread">Cart</h1>
-	            <p className="breadcrumbs"><span className="mr-2"><a href="/">Home</a></span> <span>Cart</span></p>
+	            <p className="breadcrumbs"><span className="mr-2"><Link href="/">Home</Link></span> <span>Cart</span></p>
             </div>
 
           </div>
@@ -36,7 +37,7 @@ export default function CartPage() {
 						    </thead>
 						    <tbody>
 						      <tr className="text-center">
-						        <td className="product-remove"><a href="#"><span className="icon-close"></span></a></td>
+						        <td className="product-remove"><a href="#"><span className="fa-solid fa-xmark"></span></a></td>
 
 						        <td className="image-prod"><div className="img" style={{ backgroundImage: "url('/images/menu-2.jpg')" }}></div></td>
 
@@ -57,7 +58,7 @@ export default function CartPage() {
 						      </tr>
 
 						      <tr className="text-center">
-						        <td className="product-remove"><a href="#"><span className="icon-close"></span></a></td>
+						        <td className="product-remove"><a href="#"><span className="fa-solid fa-xmark"></span></a></td>
 
 						        <td className="image-prod"><div className="img" style={{ backgroundImage: "url('/images/dish-2.jpg')" }}></div></td>
 
@@ -103,7 +104,7 @@ export default function CartPage() {
     						<span>$17.60</span>
     					</p>
     				</div>
-    				<p className="text-center"><a href="/checkout" className="btn btn-primary py-3 px-4">Proceed to Checkout</a></p>
+    				<p className="text-center"><Link href="/checkout" className="btn btn-primary py-3 px-4">Proceed to Checkout</Link></p>
     			</div>
     		</div>
 			</div>
